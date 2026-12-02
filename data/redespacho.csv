@@ -27217,3 +27217,16 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-11-29,CRE,D,Área Oriental,05:00,24:00,Mayor demanda a la prevista.
 2026-11-29,EMSC,CNR,Minera San Cristóbal,08:55,11:15,"Reducción de carga de 45.0 MW a 15.0 MW, debido a parada de los molinos SAG, Bolas 1 y Bolas 2 para instalación de brida en tuberías de agua de proceso."
 2026-11-29,COBEE,G,Sistema Miguillas,19:00,22:00,Menores aportes laterales de agua a lo previsto.
+2026-11-30,HB,G,Sistema Taquesi,00:15,24:00,Mayores aportes laterales de agua a lo previsto.
+2026-11-30,DELAPAZ,D,Área Norte,01:00,06:00,Mayor demanda a la prevista.
+2026-11-30,COBEE,G,Sistema Miguillas,01:00,08:00,Mayores aportes laterales de agua a lo previsto.
+2026-11-30,CRE,D,Área Oriental,01:00,14:00,Mayor demanda a la prevista.
+2026-11-30,ENDE CORANI,G,Central Eólica Qollpana I y II,01:00,22:00,"Mayor generación, condiciones climáticas favorables."
+2026-11-30,ENDEG,G,Central Eólica El Dorado,01:00,24:00,"Mayor generación, condiciones climáticas favorables."
+2026-11-30,COBEE,G,Sistema Zongo,01:00,24:00,Mayores aportes laterales de agua a lo previsto.
+2026-11-30,SEPSA,D,Área Potosí,05:00,12:00,Menor demanda a la prevista.
+2026-11-30,ENDEG,G,Central Solar Oruro I y II,07:00,16:00,"Mayor generación, condiciones climáticas favorables."
+2026-11-30,CESSA,D,Área Sucre,11:00,24:00,Mayor demanda a la prevista.
+2026-11-30,SETAR,D,Área Tarija,13:00,16:00,Mayor demanda a la prevista.
+2026-11-30,ENDE DELBENI,D,Área Trinidad,14:00,24:00,Menor demanda a la prevista.
+2026-11-30,COBEE,G,Sistema Miguillas,22:00,24:00,Mayores aportes laterales de agua a lo previsto.

@@ -91081,3 +91081,33 @@ fecha,agente,cat,componente,de_hrs,a_hrs,potencia,causa
 2026-11-29,AGUAÍ ENERGÍA,G,AGU02,19:00,24:00,43.31 MW,Baja presión de vapor en caldero.
 2026-11-29,ENDE GUARACACHI,G,SBU01,20:40,24:00,2.20 MW,Baja presión de vapor en caldero.
 2026-11-29,GBE,G,GBE01,22:00,24:00,11.84 MW,Baja presión de vapor en caldero.
+2026-11-30,ENDE GUARACACHI,G,SBU01,00:00,07:09,2.50 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU01,00:00,07:30,3.30 MW,Baja presión de vapor en caldero.
+2026-11-30,ENDE GUARACACHI,G,UNA01,00:00,07:45,3.90 MW,Baja presión de vapor en caldero.
+2026-11-30,GBE,G,GBE01,00:00,07:45,12.70 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU02,00:00,11:21,44.00 MW,Baja presión de vapor en caldero.
+2026-11-30,ENDE GUARACACHI,G,SBU01,07:09,17:15,3.20 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU01,07:30,11:15,2.70 MW,Baja presión de vapor en caldero.
+2026-11-30,ENDE GUARACACHI,G,UNA01,07:45,08:11,3.30 MW,Baja presión de vapor en caldero.
+2026-11-30,GBE,G,GBE01,07:45,14:30,11.60 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU01,11:15,18:30,3.40 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU02,11:21,19:24,42.22 MW,Baja presión de vapor en caldero.
+2026-11-30,CE,G,BUL01,13:51,18:04,29.40 MW,Restricción de gas a la central.
+2026-11-30,ENDE ANDINA,G,WAR10,13:54,14:45,37.00 MW,Prefiltros saturados de la unidad WAR11.
+2026-11-30,ENDE ANDINA,G,WAR11,13:54,14:45,39.00 MW,Prefiltros saturados.
+2026-11-30,ENDE ANDINA,G,WAR12,13:54,14:45,39.00 MW,Prefiltros saturados de la unidad WAR11.
+2026-11-30,GBE,G,GBE01,14:30,15:45,10.20 MW,Baja presión de vapor en caldero.
+2026-11-30,ENDE ANDINA,G,WAR12,14:45,24:00,33.50 MW,Prefiltros saturados de la unidad WAR11.
+2026-11-30,ENDE ANDINA,G,WAR10,14:45,24:00,33.00 MW,Prefiltros saturados de la unidad WAR11.
+2026-11-30,ENDE ANDINA,G,WAR11,14:45,24:00,33.50 MW,Prefiltros saturados.
+2026-11-30,GBE,G,GBE01,15:45,24:00,12.20 MW,Baja presión de vapor en caldero.
+2026-11-30,ENDE GUARACACHI,G,GCH10,16:49,24:00,41.40 MW,Falla de calibración en válvula de seguridad de vapor.
+2026-11-30,ENDE GUARACACHI,G,GCH12,16:53,24:00,35.50 MW,Falla de calibración en válvula de seguridad de vapor.
+2026-11-30,ENDE GUARACACHI,G,GCH09,16:53,24:00,55.38 MW,Falla de calibración en válvula de seguridad de vapor.
+2026-11-30,ENDE GUARACACHI,G,SBU01,17:15,24:00,2.80 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU01,18:30,21:30,2.60 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU02,19:24,19:54,37.64 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU02,19:54,20:32,32.30 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU02,20:32,22:44,35.50 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU01,21:30,24:00,2.90 MW,Baja presión de vapor en caldero.
+2026-11-30,AGUAÍ ENERGÍA,G,AGU02,22:44,24:00,38.90 MW,Baja presión de vapor en caldero.
