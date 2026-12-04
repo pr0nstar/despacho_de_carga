@@ -91149,3 +91149,64 @@ fecha,agente,cat,componente,de_hrs,a_hrs,potencia,causa
 2026-12-01,AGUAÍ ENERGÍA,G,AGU01,20:45,24:00,2.40 MW,Baja presión de vapor en caldero.
 2026-12-01,ENDE GUARACACHI,G,SBU01,21:15,24:00,2.30 MW,Baja presión de vapor en caldero.
 2026-12-01,ENDE GUARACACHI,G,UNA01,22:30,24:00,4.30 MW,Baja presión de vapor en caldero.
+2026-12-02,GBE,G,GBE01,00:00,04:15,11.90 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU02,00:00,04:25,41.11 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,SBU01,00:00,05:00,2.40 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU01,00:00,07:00,2.70 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,UNA01,00:00,08:00,3.80 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,GCH10,00:00,24:00,54.40 MW,Calentamiento de carcaza de turbina.
+2026-12-02,ENDE GUARACACHI,G,GCH09,00:00,24:00,55.60 MW,Calentamiento de carcaza de turbina.
+2026-12-02,ENDE GUARACACHI,G,GCH12,00:00,24:00,73.30 MW,Calentamiento de carcaza de turbina.
+2026-12-02,GBE,G,GBE01,04:15,06:45,12.70 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU02,04:25,15:10,45.50 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,SBU01,05:00,08:30,2.80 MW,Baja presión de vapor en caldero.
+2026-12-02,GBE,G,GBE01,06:45,15:00,11.60 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU01,07:00,08:30,2.00 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,UNA01,08:00,10:15,3.30 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU01,08:30,13:00,2.70 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,SBU01,08:30,19:45,2.20 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE ANDINA,G,WAR12,08:41,09:01,33.90 MW,Prefiltros saturados de la unidad WAR11.
+2026-12-02,ENDE ANDINA,G,WAR10,08:41,09:01,32.20 MW,Prefiltros saturados de la unidad WAR11.
+2026-12-02,ENDE ANDINA,G,WAR11,08:41,09:01,33.90 MW,Prefiltros saturados.
+2026-12-02,ENDE ANDINA,G,WAR11,09:01,09:31,35.50 MW,Prefiltros saturados.
+2026-12-02,ENDE ANDINA,G,WAR10,09:01,09:31,34.00 MW,Prefiltros saturados de la unidad WAR11.
+2026-12-02,ENDE ANDINA,G,WAR12,09:01,09:31,35.50 MW,Prefiltros saturados de la unidad WAR11.
+2026-12-02,ENDE ANDINA,G,WAR10,09:31,22:17,32.20 MW,Prefiltros saturados de la unidad WAR11.
+2026-12-02,ENDE ANDINA,G,WAR11,09:31,22:17,33.90 MW,Prefiltros saturados.
+2026-12-02,ENDE ANDINA,G,WAR12,09:31,22:17,33.90 MW,Prefiltros saturados de la unidad WAR11.
+2026-12-02,ENDE GUARACACHI,G,UNA01,10:15,20:15,4.00 MW,Baja presión de vapor en caldero.
+2026-12-02,CE,G,BUL01,10:50,18:23,29.40 MW,Restricción de gas a la central.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU01,13:00,16:12,3.70 MW,Baja presión de vapor en caldero.
+2026-12-02,GBE,G,GBE01,15:00,15:30,10.21 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU02,15:10,15:38,33.30 MW,Baja presión de vapor en caldero.
+2026-12-02,GBE,G,GBE01,15:30,24:00,12.00 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU02,15:38,16:28,22.20 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU02,16:28,18:18,27.78 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU01,18:08,24:00,2.60 MW,Baja presión de vapor en caldero.
+2026-12-02,AGUAÍ ENERGÍA,G,AGU02,18:18,24:00,32.30 MW,Baja presión de vapor en caldero.
+2026-12-02,CE,G,BUL01,18:23,20:04,28.50 MW,Restricción de gas a la central.
+2026-12-02,ENDE GUARACACHI,G,SBU01,19:45,20:15,3.10 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,SBU01,20:15,24:00,2.90 MW,Baja presión de vapor en caldero.
+2026-12-02,ENDE GUARACACHI,G,UNA01,20:15,24:00,3.60 MW,Baja presión de vapor en caldero.
+2026-12-03,AGUAÍ ENERGÍA,G,AGU01,00:00,04:30,2.90 MW,Baja presión de vapor en caldero.
+2026-12-03,AGUAÍ ENERGÍA,G,AGU02,00:00,07:15,33.00 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE GUARACACHI,G,UNA01,00:00,08:15,3.90 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE GUARACACHI,G,SBU01,00:00,10:00,2.40 MW,Baja presión de vapor en caldero.
+2026-12-03,GBE,G,GBE01,00:00,15:15,11.90 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE GUARACACHI,G,GCH10,00:00,24:00,54.40 MW,Calentamiento de carcaza de turbina.
+2026-12-03,ENDE GUARACACHI,G,GCH09,00:00,24:00,55.60 MW,Calentamiento de carcaza de turbina.
+2026-12-03,ENDE GUARACACHI,G,GCH12,00:00,24:00,73.30 MW,Calentamiento de carcaza de turbina.
+2026-12-03,AGUAÍ ENERGÍA,G,AGU01,04:30,07:00,3.80 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE GUARACACHI,G,UNA01,08:15,16:15,4.70 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE ANDINA,G,WAR11,08:34,21:47,33.90 MW,Prefiltros saturados.
+2026-12-03,ENDE ANDINA,G,WAR12,08:34,21:47,33.90 MW,Prefiltros saturados de la unidad WAR11.
+2026-12-03,ENDE ANDINA,G,WAR10,08:34,21:47,32.20 MW,Prefiltros saturados en la unidad WAR11.
+2026-12-03,ENDE GUARACACHI,G,SBU01,10:00,10:15,0.70 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE GUARACACHI,G,SBU01,10:15,22:45,2.10 MW,Baja presión de vapor en caldero.
+2026-12-03,AGUAÍ ENERGÍA,G,AGU01,12:07,15:38,2.90 MW,Baja presión de vapor en caldero.
+2026-12-03,GBE,G,GBE01,15:15,20:00,10.90 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE GUARACACHI,G,UNA01,16:15,20:00,3.70 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE GUARACACHI,G,UNA01,20:00,24:00,4.20 MW,Baja presión de vapor en caldero.
+2026-12-03,GBE,G,GBE01,20:00,24:00,11.60 MW,Baja presión de vapor en caldero.
+2026-12-03,ENDE ANDINA,G,SUR11,21:47,24:00,40.00 MW,Alto diferencial en filtro de aire de la turbina.
+2026-12-03,ENDE GUARACACHI,G,SBU01,22:45,24:00,2.50 MW,Baja presión de vapor en caldero.
