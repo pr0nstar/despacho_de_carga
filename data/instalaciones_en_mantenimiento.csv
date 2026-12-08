@@ -328742,3 +328742,380 @@ fecha,agente,cat,componente,de_hrs,a_hrs,tipo,trabajo
 2026-12-03,ENDE GUARACACHI,G,UYU01,16:39,24:00,Programado,Mantenimiento anual de subestación.
 2026-12-03,ENDE GUARACACHI,G,TRSUY23001,17:31,24:00,Programado,Mantenimiento anual de subestación.
 2026-12-03,ENDE TRANSMISION,T,UYU-SUY23001,17:33,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE TRANSMISION,T,UYU-SUY23001,00:00,05:02,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,TRSUY23001,00:00,05:04,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU22,00:00,05:29,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU03,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU04,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU05,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU06,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU07,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU08,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU09,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU10,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU11,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU12,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU13,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU14,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU15,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU16,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU17,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU18,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU19,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU20,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU21,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU01,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU02,00:00,05:34,Programado,Mantenimiento anual de subestación.
+2026-12-04,COBEE,G,SAI-TIQ115,00:00,18:35,Programado,Reemplazo de relé de protección de distancia del interruptor A3-102.
+2026-12-04,AGUAÍ ENERGÍA,G,TRAGU11502,00:00,24:00,Programado,Inicio de periodo interzafra
+2026-12-04,AGUAÍ ENERGÍA,G,TRAGU11505,00:00,24:00,Programado,Inicio de periodo interzafra
+2026-12-04,AGUAÍ ENERGÍA,G,AGU02,00:00,24:00,Programado,Periodo interzafra.
+2026-12-04,AGUAÍ ENERGÍA,G,AGU03,00:00,24:00,Programado,Periodo interzafra.
+2026-12-04,CE,G,BUL03,00:00,24:00,Forzado,Restricción de gas a la central.
+2026-12-04,CRE,D,BEL-VSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-04,CRE,D,TRVSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-04,CRE,D,ALI_03_11,00:00,24:00,Forzado,Pérdida de gas SF6 en la celda número 10 en media tensión.
+2026-12-04,CRE,D,CTO-VLU11501,00:00,24:00,Forzado,"Desconexión de emergencia, postes dañados."
+2026-12-04,DELAPAZ,D,TRKEN06905,00:00,24:00,Forzado,Energizado en vacío.
+2026-12-04,DELAPAZ,D,ROS-TBA115,00:00,24:00,Programado,Requerimiento operativo.
+2026-12-04,DELAPAZ,D,TRCRN11502,00:00,24:00,Programado,Energizado en vacío.
+2026-12-04,DELAPAZ,D,TRSRQ06901,00:00,24:00,Programado,Construcción de la variante de línea aérea de 69 kV Alto Achachicala – Achacachi y desenergización de la subestación San Roque.
+2026-12-04,ELFEC,D,TRALA11501,00:00,24:00,Programado,Desmontaje de transformador T-290.
+2026-12-04,ELFEC,D,TRSAN11501,00:00,24:00,Programado,Cambio de transformador.
+2026-12-04,EMVINTO,CNR,TRCMV06902,00:00,24:00,Forzado,"Mantenimiento, cambio de aceite dieléctrico."
+2026-12-04,ENDE ANDINA,G,TRERI23040,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-04,ENDE ANDINA,G,ERI32,00:00,24:00,Programado,Inspección tipo B.
+2026-12-04,ENDE ANDINA,G,ERI40,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-04,ENDE ANDINA,G,ERI41,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-04,ENDE ANDINA,G,ERI42,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-04,ENDE ANDINA,G,TRERI23032,00:00,24:00,Programado,Inspección tipo B.
+2026-12-04,ENDE ANDINA,G,ERI02,00:00,24:00,Programado,Mantenimiento.
+2026-12-04,ENDE ANDINA,G,SUR40,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-04,ENDE ANDINA,G,WAR32,00:00,24:00,Programado,"Inspección tipo ""A""."
+2026-12-04,ENDE ANDINA,G,SUR42,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-04,ENDE ANDINA,G,SUR41,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-04,ENDE ANDINA,G,ERI04,00:00,24:00,Programado,Mantenimiento.
+2026-12-04,ENDE ANDINA,G,ERI01,00:00,24:00,Programado,Mantenimiento.
+2026-12-04,ENDE GUARACACHI,G,ARJ01,00:00,24:00,Forzado,Mantenimiento en sistema de lubricación.
+2026-12-04,ENDE GUARACACHI,G,ARJ02,00:00,24:00,Forzado,Mantenimiento en sistema de arranque.
+2026-12-04,ENDE GUARACACHI,G,ARJ03,00:00,24:00,Forzado,Mantenimiento en sistema de refrigeración.
+2026-12-04,ENDE GUARACACHI,G,ARJ15,00:00,24:00,Programado,Mantenimiento general del motor.
+2026-12-04,ENDE ORURO,D,TRINT11501,00:00,24:00,Forzado,Causas internas de la planta.
+2026-12-04,ENDE TRANSMISION,T,REBRE50001,00:00,24:00,Forzado,Energización de los autotransformadores ATBRE50001 y ATBRE50001.
+2026-12-04,ENDE VALLE HERMOSO,G,ALT02,00:00,24:00,Programado,Mantenimiento mayor.
+2026-12-04,ENDE VALLE HERMOSO,G,VHE02,00:00,24:00,Programado,"Extensión de mantenimiento, inspección en sección caliente de turbina."
+2026-12-04,ENDEG,G,SJU08,00:00,24:00,Programado,Reparación de daños en las palas.
+2026-12-04,ENDEG,G,SJU07,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-04,ENDEG,G,SJU06,00:00,24:00,Programado,Mejora de puesta a tierra en palas.
+2026-12-04,ENDEG,G,SJU09,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-04,ENDEG,G,SJU10,00:00,24:00,Forzado,Falla por alarma de vibración.
+2026-12-04,ENDEG,G,SJU11,00:00,24:00,Forzado,Bajo nivel de aceite en gearbox.
+2026-12-04,ENDEG,G,EWA01,00:00,24:00,Forzado,Detenida por demasiados reinicios.
+2026-12-04,ENDEG,G,TRSJU11501,00:00,24:00,Forzado,Arco en circuito N° 2 del parque eólico.
+2026-12-04,ENDEG,G,EDO04,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-04,ENDEG,G,EDO01,00:00,24:00,Programado,Cambio de dampers.
+2026-12-04,ENDEG,G,SJU05,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-04,ENDEG,G,SJU04,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-04,ENDEG,G,SJU03,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-04,ENDEG,G,SJU02,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-04,ENDEG,G,SJU01,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-04,ENDEG,G,EDO09,00:00,24:00,Forzado,Aumento en sus vibraciones
+2026-12-04,ENDEG,G,EDO08,00:00,24:00,Programado,Mantenimiento a sistema HUB.
+2026-12-04,GBE,G,IAG01,00:00,24:00,Programado,Finalización del periodo de zafra.
+2026-12-04,SEPSA,D,TRVEL06904,00:00,24:00,Programado,Energizado en vacío.
+2026-12-04,SETAR,D,TRTAJ11502,00:00,24:00,Programado,Trabajos de adecuación de salida de línea subterránea TAJ-VAV02401 y 02; y alimentadores de S/E Tarija en 24.9 kV.
+2026-12-04,SETAR,D,TRCRI06901,00:00,24:00,Programado,Intercambio de transformador 1 por transformador 2 de subestación Caraparí.
+2026-12-04,SETAR,D,TRVAB11503,00:00,24:00,Programado,Intercambio de transformadores de potencia de 115/6.6 kV.
+2026-12-04,ENDE CORANI,G,COR02,08:00,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-04,ENDE CORANI,G,TRCOR11502,08:03,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-04,EMSC,CNR,K15,08:46,11:00,Programado,Cambio de sentido de giro.
+2026-12-04,EMSC,CNR,K5,08:49,11:00,Programado,Trabajos de mantenimiento en los ciclones invertidos.
+2026-12-04,EMSC,CNR,K1,08:50,11:00,Programado,Trabajos de mantenimiento en los ciclones invertidos.
+2026-12-04,EMSC,CNR,K5,11:00,11:07,Forzado,Extensión de mantenimiento.
+2026-12-04,EMSC,CNR,K15,11:00,11:11,Forzado,Extensión de mantenimiento.
+2026-12-04,EMSC,CNR,K1,11:00,11:19,Forzado,Extensión de mantenimiento.
+2026-12-04,ENDE GUARACACHI,G,UYU22,17:15,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU02,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU11,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU10,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU09,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU08,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU07,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU06,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU05,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU04,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU03,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU01,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU21,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU20,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU19,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU18,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU17,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU16,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU12,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU14,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU15,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,UYU13,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE GUARACACHI,G,TRSUY23001,17:34,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-04,ENDE TRANSMISION,T,UYU-SUY23001,17:37,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE TRANSMISION,T,UYU-SUY23001,00:00,05:10,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,TRSUY23001,00:00,05:14,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU22,00:00,05:31,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU18,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU19,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU20,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU21,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU01,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU02,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU03,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU04,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU05,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU06,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU07,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU08,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU09,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU10,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU11,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU12,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU13,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU14,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU15,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU16,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU17,00:00,05:44,Programado,Mantenimiento anual de subestación.
+2026-12-05,AGUAÍ ENERGÍA,G,AGU02,00:00,24:00,Programado,Periodo interzafra.
+2026-12-05,AGUAÍ ENERGÍA,G,TRAGU11502,00:00,24:00,Programado,Periodo interzafra.
+2026-12-05,AGUAÍ ENERGÍA,G,AGU03,00:00,24:00,Programado,Periodo interzafra.
+2026-12-05,AGUAÍ ENERGÍA,G,TRAGU11505,00:00,24:00,Programado,Periodo interzafra.
+2026-12-05,CE,G,BUL03,00:00,24:00,Forzado,Restricción de gas a la central.
+2026-12-05,CRE,D,ALI_03_11,00:00,24:00,Forzado,Pérdida de gas SF6 en la celda número 10 en media tensión.
+2026-12-05,CRE,D,TRVSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-05,CRE,D,BEL-VSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-05,CRE,D,CTO-VLU11501,00:00,24:00,Forzado,"Desconexión de emergencia, postes dañados."
+2026-12-05,DELAPAZ,D,CUM-CHQ11501,00:00,24:00,Forzado,"Descargas atmosféricas, rotura en cadena de aisladores."
+2026-12-05,DELAPAZ,D,TRKEN06905,00:00,24:00,Forzado,Energizado en vacío.
+2026-12-05,DELAPAZ,D,TRCRN11502,00:00,24:00,Programado,Energizado en vacío.
+2026-12-05,DELAPAZ,D,ROS-TBA115,00:00,24:00,Programado,Requerimiento operativo.
+2026-12-05,DELAPAZ,D,TRSRQ06901,00:00,24:00,Programado,Construcción de la variante de línea aérea de 69 kV Alto Achachicala – Achacachi y desenergización de la subestación San Roque.
+2026-12-05,ELFEC,D,TRALA11501,00:00,24:00,Programado,Desmontaje de transformador T-290.
+2026-12-05,ELFEC,D,TRSAN11501,00:00,24:00,Programado,Cambio de transformador.
+2026-12-05,EMVINTO,CNR,TRCMV06902,00:00,24:00,Forzado,"Mantenimiento, cambio de aceite dieléctrico."
+2026-12-05,ENDE ANDINA,G,WAR11,00:00,24:00,Programado,Mantenimiento sistema aire de admisión prefiltros.
+2026-12-05,ENDE ANDINA,G,WAR32,00:00,24:00,Programado,"Inspección tipo ""A""."
+2026-12-05,ENDE ANDINA,G,TRERI23040,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-05,ENDE ANDINA,G,SUR40,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-05,ENDE ANDINA,G,ERI42,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-05,ENDE ANDINA,G,ERI02,00:00,24:00,Programado,Mantenimiento.
+2026-12-05,ENDE ANDINA,G,ERI01,00:00,24:00,Programado,Mantenimiento.
+2026-12-05,ENDE ANDINA,G,ERI04,00:00,24:00,Programado,Mantenimiento.
+2026-12-05,ENDE ANDINA,G,SUR41,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-05,ENDE ANDINA,G,SUR42,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-05,ENDE ANDINA,G,ERI40,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-05,ENDE ANDINA,G,ERI41,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-05,ENDE ANDINA,G,ERI32,00:00,24:00,Programado,Inspección tipo B.
+2026-12-05,ENDE ANDINA,G,TRERI23032,00:00,24:00,Programado,Inspección tipo B.
+2026-12-05,ENDE CORANI,G,TRCOR11502,00:00,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-05,ENDE CORANI,G,COR02,00:00,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-05,ENDE GUARACACHI,G,ARJ01,00:00,24:00,Forzado,Mantenimiento en sistema de lubricación.
+2026-12-05,ENDE GUARACACHI,G,ARJ02,00:00,24:00,Forzado,Mantenimiento en sistema de arranque.
+2026-12-05,ENDE GUARACACHI,G,ARJ03,00:00,24:00,Forzado,Mantenimiento en sistema de refrigeración.
+2026-12-05,ENDE GUARACACHI,G,ARJ15,00:00,24:00,Programado,Mantenimiento general del motor.
+2026-12-05,ENDE ORURO,D,TRINT11501,00:00,24:00,Forzado,Causas internas de la planta.
+2026-12-05,ENDE TRANSMISION,T,REBRE50001,00:00,24:00,Forzado,Energización de los autotransformadores ATBRE50001 y ATBRE50001.
+2026-12-05,ENDE VALLE HERMOSO,G,VHE02,00:00,24:00,Programado,"Extensión de mantenimiento, inspección en sección caliente de turbina."
+2026-12-05,ENDE VALLE HERMOSO,G,ALT02,00:00,24:00,Programado,Mantenimiento mayor.
+2026-12-05,ENDEG,G,SJU02,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-05,ENDEG,G,SJU03,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-05,ENDEG,G,SJU04,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-05,ENDEG,G,SJU05,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-05,ENDEG,G,SJU06,00:00,24:00,Programado,Mejora de puesta a tierra en palas.
+2026-12-05,ENDEG,G,SJU07,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-05,ENDEG,G,SJU08,00:00,24:00,Programado,Reparación de daños en las palas.
+2026-12-05,ENDEG,G,SJU09,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-05,ENDEG,G,SJU10,00:00,24:00,Forzado,Falla por alarma de vibración.
+2026-12-05,ENDEG,G,SJU11,00:00,24:00,Forzado,Bajo nivel de aceite en gearbox.
+2026-12-05,ENDEG,G,EWA01,00:00,24:00,Forzado,Detenida por demasiados reinicios.
+2026-12-05,ENDEG,G,SJU01,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-05,ENDEG,G,EDO09,00:00,24:00,Forzado,Aumento en sus vibraciones
+2026-12-05,ENDEG,G,EDO08,00:00,24:00,Programado,Mantenimiento a sistema HUB.
+2026-12-05,ENDEG,G,EDO04,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-05,ENDEG,G,EDO01,00:00,24:00,Programado,Cambio de dampers.
+2026-12-05,ENDEG,G,TRSJU11501,00:00,24:00,Forzado,Arco en circuito N° 2 del parque eólico.
+2026-12-05,GBE,G,IAG01,00:00,24:00,Programado,Finalización del periodo de zafra.
+2026-12-05,SEPSA,D,TRVEL06904,00:00,24:00,Programado,Energizado en vacío.
+2026-12-05,SETAR,D,TRCRI06901,00:00,24:00,Programado,Intercambio de transformador 1 por transformador 2 de subestación Caraparí.
+2026-12-05,SETAR,D,TRTAJ11502,00:00,24:00,Programado,Trabajos de adecuación de salida de línea subterránea TAJ-VAV02401 y 02; y alimentadores de S/E Tarija en 24.9 kV.
+2026-12-05,SETAR,D,TRVAB11503,00:00,24:00,Programado,Intercambio de transformadores de potencia de 115/6.6 kV.
+2026-12-05,ENDEG,G,EWA04,00:00,24:00,Forzado,Falla de comunicación.
+2026-12-05,ENDE CORANI,G,QOL09,00:25,01:11,Programado,Desenroscado de cable.
+2026-12-05,SEPSA,D,TRDDI06903,05:57,09:31,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-05,SEPSA,D,TRDDI06901,05:58,09:30,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-05,ENDE TRANSMISION,T,DDI-KAR069,06:13,09:00,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-05,ENDE TRANSMISION,T,DDI-MAR069,06:14,09:00,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-05,ENDE TRANSMISION,T,CPARJ069,06:14,09:03,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-05,ENDE TRANSMISION,T,ARJ-MAR069,06:14,24:00,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-05,ENDE TRANSMISION,T,ARO-VHE11501,08:05,13:57,Programado,Desmontaje de transformador de corriente VHE L-ARO1.
+2026-12-05,ENDE ANDINA,G,TRWAR23032,08:23,24:00,Programado,"Inspección tipo ""A""."
+2026-12-05,COBEE,G,SAI,09:06,11:53,Programado,Mantenimiento preventivo.
+2026-12-05,COBEE,G,CRB,09:24,11:48,Programado,Mantenimiento preventivo.
+2026-12-05,DELAPAZ,D,TRCHQ11502,10:31,15:00,Programado,Desconexión de unidad de tratamiento de despolarización de azufre corrosivo de transformador de potencia IT-96 de S/E Chuquiaguillo.
+2026-12-05,GBE,G,GBE01,10:34,24:00,Programado,Finalización del periodo de zafra.
+2026-12-05,DELAPAZ,D,TRCHQ11502,15:00,15:31,Forzado,Extensión de mantenimiento.
+2026-12-05,ENDE GUARACACHI,G,UYU22,17:13,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU10,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU09,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU08,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU07,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU06,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU05,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU04,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU03,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU11,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU02,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU01,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU12,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU13,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU14,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU15,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU16,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU17,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU18,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU19,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU20,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,UYU21,17:17,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE GUARACACHI,G,TRSUY23001,17:32,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,ENDE TRANSMISION,T,UYU-SUY23001,17:35,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-05,HB,G,YAN,23:07,24:00,Forzado,Limpieza de anillo colector del generador.
+2026-12-06,HB,G,YAN,00:00,00:30,Forzado,Limpieza de anillo colector del generador.
+2026-12-06,ENDE TRANSMISION,T,UYU-SUY23001,00:00,05:09,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,TRSUY23001,00:00,05:12,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU22,00:00,05:26,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU01,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU02,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU03,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU04,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU05,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU06,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU07,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU08,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU09,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU10,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU11,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU12,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU13,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU14,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU15,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU16,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU17,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU18,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU19,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU20,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU21,00:00,05:36,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDEG,G,EWA02,00:00,05:55,Forzado,Alta temperatura en multiplicadora.
+2026-12-06,ENDEG,G,EWA04,00:00,11:30,Forzado,Falla de comunicación.
+2026-12-06,ENDE TRANSMISION,T,ARJ-MAR069,00:00,16:54,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-06,ENDE ANDINA,G,TRERI23040,00:00,17:15,Programado,"Inspección ""I"" ERI40."
+2026-12-06,AGUAÍ ENERGÍA,G,AGU02,00:00,24:00,Programado,Periodo interzafra.
+2026-12-06,AGUAÍ ENERGÍA,G,TRAGU11505,00:00,24:00,Programado,Inicio de periodo interzafra
+2026-12-06,AGUAÍ ENERGÍA,G,AGU03,00:00,24:00,Programado,Periodo interzafra.
+2026-12-06,AGUAÍ ENERGÍA,G,TRAGU11502,00:00,24:00,Programado,Inicio de periodo interzafra
+2026-12-06,CE,G,BUL03,00:00,24:00,Forzado,Restricción de gas a la central.
+2026-12-06,CRE,D,CTO-VLU11501,00:00,24:00,Forzado,"Desconexión de emergencia, postes dañados."
+2026-12-06,CRE,D,BEL-VSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-06,CRE,D,ALI_03_11,00:00,24:00,Forzado,Pérdida de gas SF6 en la celda número 10 en media tensión.
+2026-12-06,CRE,D,TRVSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-06,DELAPAZ,D,ROS-TBA115,00:00,24:00,Programado,Requerimiento operativo.
+2026-12-06,DELAPAZ,D,TRCRN11502,00:00,24:00,Programado,Energizado en vacío.
+2026-12-06,DELAPAZ,D,TRSRQ06901,00:00,24:00,Programado,Construcción de la variante de línea aérea de 69 kV Alto Achachicala – Achacachi y desenergización de la subestación San Roque.
+2026-12-06,DELAPAZ,D,CUM-CHQ11501,00:00,24:00,Forzado,"Descargas atmosféricas, rotura en cadena de aisladores."
+2026-12-06,DELAPAZ,D,TRKEN06905,00:00,24:00,Forzado,Energizado en vacío.
+2026-12-06,ELFEC,D,TRALA11501,00:00,24:00,Programado,Desmontaje de transformador T-290.
+2026-12-06,ELFEC,D,TRSAN11501,00:00,24:00,Programado,Cambio de transformador.
+2026-12-06,EMVINTO,CNR,TRCMV06902,00:00,24:00,Forzado,"Mantenimiento, cambio de aceite dieléctrico."
+2026-12-06,ENDE ANDINA,G,ERI42,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-06,ENDE ANDINA,G,WAR32,00:00,24:00,Programado,"Inspección tipo ""A""."
+2026-12-06,ENDE ANDINA,G,SUR40,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-06,ENDE ANDINA,G,ERI41,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-06,ENDE ANDINA,G,ERI40,00:00,24:00,Programado,"Inspección ""I"" ERI40."
+2026-12-06,ENDE ANDINA,G,ERI32,00:00,24:00,Programado,Inspección tipo B.
+2026-12-06,ENDE ANDINA,G,ERI02,00:00,24:00,Programado,Mantenimiento.
+2026-12-06,ENDE ANDINA,G,ERI01,00:00,24:00,Programado,Mantenimiento.
+2026-12-06,ENDE ANDINA,G,ERI04,00:00,24:00,Programado,Mantenimiento.
+2026-12-06,ENDE ANDINA,G,TRERI23032,00:00,24:00,Programado,Inspección tipo B.
+2026-12-06,ENDE ANDINA,G,SUR42,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-06,ENDE ANDINA,G,SUR41,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-06,ENDE ANDINA,G,TRWAR23032,00:00,24:00,Programado,"Inspección tipo ""A""."
+2026-12-06,ENDE ANDINA,G,WAR11,00:00,24:00,Programado,Mantenimiento sistema aire de admisión prefiltros.
+2026-12-06,ENDE CORANI,G,COR02,00:00,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-06,ENDE CORANI,G,TRCOR11502,00:00,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-06,ENDE GUARACACHI,G,ARJ15,00:00,24:00,Programado,Mantenimiento general del motor.
+2026-12-06,ENDE GUARACACHI,G,ARJ03,00:00,24:00,Forzado,Mantenimiento en sistema de refrigeración.
+2026-12-06,ENDE GUARACACHI,G,ARJ02,00:00,24:00,Forzado,Mantenimiento en sistema de arranque.
+2026-12-06,ENDE GUARACACHI,G,ARJ01,00:00,24:00,Forzado,Mantenimiento en sistema de lubricación.
+2026-12-06,ENDE ORURO,D,TRINT11501,00:00,24:00,Forzado,Causas internas de la planta.
+2026-12-06,ENDE TRANSMISION,T,REBRE50001,00:00,24:00,Forzado,Energización de los autotransformadores ATBRE50001 y ATBRE50001.
+2026-12-06,ENDE VALLE HERMOSO,G,ALT02,00:00,24:00,Programado,Mantenimiento mayor.
+2026-12-06,ENDE VALLE HERMOSO,G,VHE02,00:00,24:00,Programado,"Extensión de mantenimiento, inspección en sección caliente de turbina."
+2026-12-06,ENDEG,G,SJU07,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-06,ENDEG,G,SJU08,00:00,24:00,Programado,Reparación de daños en las palas.
+2026-12-06,ENDEG,G,SJU09,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-06,ENDEG,G,SJU10,00:00,24:00,Forzado,Falla por alarma de vibración.
+2026-12-06,ENDEG,G,SJU11,00:00,24:00,Forzado,Bajo nivel de aceite en gearbox.
+2026-12-06,ENDEG,G,EWA01,00:00,24:00,Forzado,Detenida por demasiados reinicios.
+2026-12-06,ENDEG,G,TRSJU11501,00:00,24:00,Forzado,Arco en circuito N° 2 del parque eólico.
+2026-12-06,ENDEG,G,EDO01,00:00,24:00,Programado,Cambio de dampers.
+2026-12-06,ENDEG,G,EDO04,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-06,ENDEG,G,EDO08,00:00,24:00,Programado,Mantenimiento a sistema HUB.
+2026-12-06,ENDEG,G,EDO09,00:00,24:00,Forzado,Aumento en sus vibraciones
+2026-12-06,ENDEG,G,EDO13,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-06,ENDEG,G,SJU01,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-06,ENDEG,G,SJU02,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-06,ENDEG,G,SJU03,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-06,ENDEG,G,SJU04,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-06,ENDEG,G,SJU05,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-06,ENDEG,G,SJU06,00:00,24:00,Programado,Mejora de puesta a tierra en palas.
+2026-12-06,GBE,G,IAG01,00:00,24:00,Programado,Finalización del periodo de zafra.
+2026-12-06,GBE,G,GBE01,00:00,24:00,Programado,Finalización del periodo de zafra.
+2026-12-06,SEPSA,D,TRVEL06904,00:00,24:00,Programado,Energizado en vacío.
+2026-12-06,SETAR,D,TRTAJ11502,00:00,24:00,Programado,Trabajos de adecuación de salida de línea subterránea TAJ-VAV02401 y 02; y alimentadores de S/E Tarija en 24.9 kV.
+2026-12-06,SETAR,D,TRVAB11503,00:00,24:00,Programado,Intercambio de transformadores de potencia de 115/6.6 kV.
+2026-12-06,SETAR,D,TRCRI06901,00:00,24:00,Programado,Intercambio de transformador 1 por transformador 2 de subestación Caraparí.
+2026-12-06,ENDE TRANSMISION,T,ATUYU23001,05:02,13:46,Programado,"Mediciones completas, inspección, ajustes, verificación de hermeticidad y estanqueidad en guardas."
+2026-12-06,CRE,D,TRCTO11501,05:14,15:29,Programado,"Ensayos eléctricos, pruebas funcionales y mantenimiento electromecánico de seccionadores de barra y bypass."
+2026-12-06,CRE,D,SJU-CTO11501,05:15,11:00,Programado,"Ensayos eléctricos, pruebas funcionales y mantenimiento electromecánico de seccionadores de barra y bypass."
+2026-12-06,ISABOL,T,ATURU23001,05:58,10:48,Programado,"Cambio de conexión de la señal de bajo nivel de aceite, ejecución de pruebas de disparo y señalización con sala de control."
+2026-12-06,ENDE,T,CRN-YUC115,08:00,16:21,Programado,Requerimiento operativo.
+2026-12-06,ENDE TRANSMISION,T,MAZ-VIC230,08:02,16:19,Programado,Calibración de seccionadores y mediciones de equipos de la línea Mazocruz–Vinto.
+2026-12-06,ENDE TRANSMISION,T,CSVIN-VIC230,08:04,16:18,Programado,"Calibración de seccionadores MAZ 14-A, 14-B, 15-A, 15-B y S-54/ST-54. Mediciones, inspección y ajustes en transformador de tensión capacitivo."
+2026-12-06,ENDE TRANSMISION,T,REVIN230,08:07,16:07,Programado,"Intercambiabilidad de reactor VIN 2RZ-1 L-MAZ. Mediciones, inspección y ajustes en pararrayos."
+2026-12-06,CRE,D,SJU-CTO11501,11:00,15:28,Forzado,Extensión de mantenimiento
+2026-12-06,ENDE GUARACACHI,G,UNA01,15:27,24:00,Programado,Período interzafra.
+2026-12-06,SEPSA,D,TRDDI06901,15:49,17:13,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-06,SEPSA,D,TRDDI06903,15:49,17:14,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-06,ENDE TRANSMISION,T,CPARJ069,15:52,16:54,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-06,ENDE TRANSMISION,T,DDI-MAR069,15:53,16:54,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-06,ENDE TRANSMISION,T,DDI-KAR069,15:53,16:55,Programado,"Calibración de seccionador, cambio del sensor de pararrayos y mantenimiento de los componentes observados en el vano."
+2026-12-06,ENDE GUARACACHI,G,UYU22,17:15,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU07,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU08,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU09,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU10,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU11,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU12,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU13,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU14,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU15,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU16,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU17,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU18,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU19,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU20,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU21,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU01,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU02,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU06,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU05,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU04,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,UYU03,17:19,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE GUARACACHI,G,TRSUY23001,17:30,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE TRANSMISION,T,UYU-SUY23001,17:31,24:00,Programado,Mantenimiento anual de subestación.
+2026-12-06,ENDE CORANI,G,QOL03,22:28,23:09,Programado,Desenroscado de cable.
