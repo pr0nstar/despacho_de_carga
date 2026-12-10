@@ -4194,3 +4194,7 @@ fecha,agente,cat,componente,de_hrs,a_hrs,causa
 2026-12-07,ENDE ANDINA,G,WAR10,14:14,16:35,Reducción de potencia de la unidad CCWAR10 a 72.2 MW por límite de transferencia en el autotransformador ATWAR23001 e indisponibilidad de la línea Virgen de Lujan - Cotoca.
 2026-12-07,ENDE ANDINA,G,WAR10,16:35,17:19,Reducción de potencia de la unidad CCWAR10 a 80 MW por límite de transferencia en el autotransformador ATWAR23001 e indisponibilidad de la línea Virgen de Lujan - Cotoca.
 2026-12-07,ENDE ANDINA,G,WAR10,17:19,17:30,Reducción de potencia de la unidad CCWAR10 a 95 MW por límite de transferencia en el autotransformador ATWAR23001 e indisponibilidad de la línea Virgen de Lujan - Cotoca.
+2026-12-08,ENDE ANDINA,G,WAR40,13:16,16:50,Reducción de potencia de la unidad CCWAR40 a 79.2 MW por límite de transferencia en el autotransformador ATWAR23001 e indisponibilidad de la línea Virgen de Luján - Cotoca.
+2026-12-08,ENDE ANDINA,G,WAR22,13:16,17:18,Reducción de potencia de la unidad CCWAR22 a 42.1 MW por límite de transferencia en el autotransformador ATWAR23001 e indisponibilidad de la línea Virgen de Luján - Cotoca.
+2026-12-08,ENDE ANDINA,G,WAR10,13:16,17:18,Reducción de potencia de la unidad CCWAR10 a 75.5 MW por límite de transferencia en el autotransformador ATWAR23001 e indisponibilidad de la línea Virgen de Luján - Cotoca.
+2026-12-08,ENDE ANDINA,G,WAR30,13:35,16:33,Reducción de potencia de la unidad CCWAR30 a 79.4 MW por límite de transferencia en el autotransformador ATWAR23001 e indisponibilidad de la línea Virgen de Luján - Cotoca.

@@ -329217,3 +329217,71 @@ fecha,agente,cat,componente,de_hrs,a_hrs,tipo,trabajo
 2026-12-07,ENDEG,G,EDO12,10:44,16:09,Programado,Mantenimiento.
 2026-12-07,DELAPAZ,D,TRPAM115,16:00,16:17,Forzado,Extensión de mantenimiento.
 2026-12-07,ENDE CORANI,G,QOL03,21:53,22:39,Programado,Desenroscado de cable.
+2026-12-08,ENDEG,G,EWA04,00:00,16:56,Forzado,Falla en sistema hidráulico.
+2026-12-08,ENDEG,G,TRSJU11501,00:00,17:57,Forzado,Arco en circuito N° 2 del parque eólico.
+2026-12-08,ENDEG,G,SJU09,00:00,20:41,Forzado,Apertura de celda de generación 2.
+2026-12-08,ENDEG,G,SJU07,00:00,20:54,Forzado,Apertura de celda de generación 2.
+2026-12-08,ENDEG,G,SJU02,00:00,21:14,Forzado,Apertura de celda de generación 2.
+2026-12-08,ENDEG,G,SJU03,00:00,21:18,Forzado,Apertura de celda de generación 2.
+2026-12-08,ENDEG,G,SJU01,00:00,21:22,Forzado,Apertura de celda de generación 2.
+2026-12-08,AGUAÍ ENERGÍA,G,TRAGU11502,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,AGUAÍ ENERGÍA,G,AGU02,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,AGUAÍ ENERGÍA,G,TRAGU11505,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,AGUAÍ ENERGÍA,G,AGU03,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,CE,G,BUL03,00:00,24:00,Forzado,Restricción de gas a la central.
+2026-12-08,CRE,D,ALI_03_11,00:00,24:00,Forzado,Pérdida de gas SF6 en la celda número 10 en media tensión.
+2026-12-08,CRE,D,TRVSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-08,CRE,D,BEL-VSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-08,CRE,D,CTO-VLU11501,00:00,24:00,Forzado,"Desconexión de emergencia, postes dañados."
+2026-12-08,DELAPAZ,D,ROS-TBA115,00:00,24:00,Programado,Requerimiento operativo.
+2026-12-08,DELAPAZ,D,TRSRQ06901,00:00,24:00,Programado,Construcción de la variante de línea aérea de 69 kV Alto Achachicala – Achacachi y desenergización de la subestación San Roque.
+2026-12-08,DELAPAZ,D,TRKEN06905,00:00,24:00,Forzado,Energizado en vacío.
+2026-12-08,DELAPAZ,D,TRCRN11502,00:00,24:00,Programado,Energizado en vacío.
+2026-12-08,ELFEC,D,TRSAN11501,00:00,24:00,Programado,Cambio de transformador.
+2026-12-08,ELFEC,D,TRALA11501,00:00,24:00,Programado,Desmontaje de transformador T-290.
+2026-12-08,EMVINTO,CNR,TRCMV06902,00:00,24:00,Forzado,"Mantenimiento, cambio de aceite dieléctrico."
+2026-12-08,ENDE ANDINA,G,SUR40,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-08,ENDE ANDINA,G,TRERI23032,00:00,24:00,Programado,Inspección tipo B.
+2026-12-08,ENDE ANDINA,G,SUR42,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-08,ENDE ANDINA,G,ERI02,00:00,24:00,Programado,Mantenimiento.
+2026-12-08,ENDE ANDINA,G,ERI32,00:00,24:00,Programado,Inspección tipo B.
+2026-12-08,ENDE ANDINA,G,ERI04,00:00,24:00,Programado,Mantenimiento.
+2026-12-08,ENDE ANDINA,G,ERI01,00:00,24:00,Programado,Mantenimiento.
+2026-12-08,ENDE ANDINA,G,SUR41,00:00,24:00,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-08,ENDE CORANI,G,TRCOR11502,00:00,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-08,ENDE CORANI,G,COR02,00:00,24:00,Programado,Mantenimiento mayor y cambio de transformador.
+2026-12-08,ENDE GUARACACHI,G,ARJ15,00:00,24:00,Programado,Mantenimiento general del motor.
+2026-12-08,ENDE GUARACACHI,G,TRUNA11501,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,ENDE GUARACACHI,G,ARJ03,00:00,24:00,Forzado,Mantenimiento en sistema de refrigeración.
+2026-12-08,ENDE GUARACACHI,G,ARJ01,00:00,24:00,Forzado,Mantenimiento en sistema de lubricación.
+2026-12-08,ENDE GUARACACHI,G,ARJ02,00:00,24:00,Forzado,Mantenimiento en sistema de arranque.
+2026-12-08,ENDE GUARACACHI,G,UNA01,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,ENDE ORURO,D,TRINT11501,00:00,24:00,Forzado,Causas internas de la planta.
+2026-12-08,ENDE TRANSMISION,T,REBRE50001,00:00,24:00,Forzado,Energización de los autotransformadores ATBRE50001 y ATBRE50001.
+2026-12-08,ENDE VALLE HERMOSO,G,VHE02,00:00,24:00,Programado,"Extensión de mantenimiento, inspección en sección caliente de turbina."
+2026-12-08,ENDE VALLE HERMOSO,G,ALT02,00:00,24:00,Programado,Mantenimiento mayor.
+2026-12-08,ENDEG,G,SJU04,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-08,ENDEG,G,SJU06,00:00,24:00,Programado,Mejora de puesta a tierra en palas.
+2026-12-08,ENDEG,G,SJU05,00:00,24:00,Forzado,Apertura de celda de generación 2.
+2026-12-08,ENDEG,G,EWA01,00:00,24:00,Forzado,Detenida por demasiados reinicios.
+2026-12-08,ENDEG,G,SJU11,00:00,24:00,Forzado,Bajo nivel de aceite en gearbox.
+2026-12-08,ENDEG,G,SJU10,00:00,24:00,Forzado,Falla por alarma de vibración.
+2026-12-08,ENDEG,G,SJU08,00:00,24:00,Programado,Reparación de daños en las palas.
+2026-12-08,ENDEG,G,EDO01,00:00,24:00,Programado,Cambio de dampers.
+2026-12-08,ENDEG,G,EDO04,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-08,ENDEG,G,EDO08,00:00,24:00,Programado,Mantenimiento a sistema HUB.
+2026-12-08,ENDEG,G,EDO09,00:00,24:00,Forzado,Aumento en sus vibraciones
+2026-12-08,GBE,G,GBE01,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,GBE,G,IAG01,00:00,24:00,Programado,Periodo interzafra.
+2026-12-08,SEPSA,D,TRVEL06904,00:00,24:00,Programado,Energizado en vacío.
+2026-12-08,SETAR,D,TRVAB11503,00:00,24:00,Programado,Intercambio de transformadores de potencia de 115/6.6 kV.
+2026-12-08,SETAR,D,TRTAJ11502,00:00,24:00,Programado,Trabajos de adecuación de salida de línea subterránea TAJ-VAV02401 y 02; y alimentadores de S/E Tarija en 24.9 kV.
+2026-12-08,SETAR,D,TRCRI06901,00:00,24:00,Programado,Intercambio de transformador 1 por transformador 2 de subestación Caraparí.
+2026-12-08,ENDE ANDINA,G,WAR21,00:01,24:00,Programado,Trabajos de mantenimiento difusor.
+2026-12-08,ENDE TRANSMISION,T,RESAD50002,07:38,15:25,Programado,Mejoramiento de hermeticidad a reactor barra STV2 1RY-4.
+2026-12-08,DELAPAZ,D,VST-ALP11501,09:12,13:00,Programado,"Pruebas a los transformadores de tensión de línea y medición de malla de puesta a tierra, en S/E Villa Santiago."
+2026-12-08,DELAPAZ,D,KEN-VST11501,09:12,13:00,Programado,"Pruebas a los transformadores de tensión de línea y medición de malla de puesta a tierra, en S/E Villa Santiago."
+2026-12-08,ENDEG,G,EDO12,09:14,13:32,Programado,Mantenimiento anual de 5 años.
+2026-12-08,ELFEC,D,TRQOL11503,09:17,24:00,Programado,Cambio de IED PP1 HITACHI RET670 en bahía T1290 y pruebas eléctricas de equipos de patio. Mantenimiento básico de equipos de patio.
+2026-12-08,DELAPAZ,D,VST-ALP11501,13:00,14:33,Forzado,Extensión de mantenimiento.
+2026-12-08,DELAPAZ,D,KEN-VST11501,13:00,14:34,Forzado,Extensión de mantenimiento.
