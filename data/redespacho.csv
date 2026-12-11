@@ -27324,3 +27324,11 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-12-08,DELAPAZ,D,Área Norte,09:00,18:00,Mayor demanda a la prevista.
 2026-12-08,CRE,D,Área Oriental,10:00,19:00,Menor demanda a la prevista.
 2026-12-08,ENDE GUARACACHI,G,San Jacinto,14:00,18:00,"A solicitud de GADT, liberación del agua del embalse de San Jacinto."
+2026-12-09,COBEE,G,Sistema Zongo,01:00,13:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-09,ENDE DELBENI,D,Área Trinidad,01:00,24:00,Menor demanda a la prevista.
+2026-12-09,ENDEG,G,Central Eólica Warnes,01:00,24:00,Disponibilidad de la central.
+2026-12-09,ENDEG,G,Central Eólica San Julián,01:00,24:00,Disponibilidad de la central.
+2026-12-09,DELAPAZ,D,Área Norte,08:00,24:00,Mayor demanda a la prevista.
+2026-12-09,ENDEG,G,Central Misicuni,10:00,24:00,Mayor generación por bajo nivel en embalse de compensación.
+2026-12-09,EMSC,CNR,Minera San Cristóbal,13:26,13:41,"Reducción de demanda de 44.1 MW a 30.9 MW, debido a parada de correa 220-CV-010."
+2026-12-09,ENDE CORANI,G,Central Eólica Qollpana I y II,16:00,22:00,"Mayor generación, condiciones climáticas favorables."
