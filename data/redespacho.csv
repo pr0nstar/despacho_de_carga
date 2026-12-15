@@ -27343,3 +27343,30 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-12-10,EMSC,CNR,Minera San Cristóbal,08:47,12:25,"Reducción de demanda de 24.4 MW a 15.2 MW, parada de correa 220-CV-010."
 2026-12-10,HB,G,Sistema Taquesi,10:00,14:00,Menores aportes laterales de agua a lo previsto.
 2026-12-10,CESSA,D,Área Sucre,10:00,24:00,Mayor demanda a la prevista.
+2026-12-11,COBEE,G,Sistema Miguillas,00:00,11:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-11,COBEE,G,Sistema Zongo,00:00,13:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-11,DELAPAZ,D,Área Norte,01:00,18:00,Mayor demanda a la prevista.
+2026-12-11,CESSA,D,Área Sucre,01:00,24:00,Mayor demanda a la prevista.
+2026-12-11,ENDE DELBENI,D,Área Trinidad,01:00,24:00,Menor demanda a la prevista.
+2026-12-11,ENDEG,G,Central eólica Warnes,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-11,ENDE CORANI,G,Central Corani,01:19,04:00,Mayores aportes laterales de agua en Río Vinto.
+2026-12-11,CRE,D,Área Oriental,02:00,24:00,Menor demanda a la prevista.
+2026-12-11,ENDEG,G,Central eólica Warnes,03:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-11,ENDE CORANI,G,Central eólica Qollpana I y II,11:00,24:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-11,COBEE,G,Sistema Zongo,23:00,24:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-12,DELAPAZ,D,Área Norte,01:00,16:00,Mayor demanda a la prevista.
+2026-12-12,ENDE DELBENI,D,Área Trinidad,01:00,17:00,Mayor demanda a la prevista.
+2026-12-12,ENDEG,G,Central Eólica San Julián,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-12,COBEE,G,Sistema Zongo,01:00,24:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-12,COBEE,G,Sistema Miguillas,01:00,24:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-12,ENDE CORANI,G,Central Eólica Qollpana I y II,07:00,22:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-12,SEPSA,D,Área Potosí,08:00,17:00,Menor demanda a la prevista.
+2026-12-12,HB,G,Sistema Taquesi,14:00,22:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-12,CRE,D,Área Oriental,21:00,24:00,Mayor demanda a la prevista.
+2026-12-13,DELAPAZ,D,Área Norte,01:00,05:00,Mayor demanda a la prevista.
+2026-12-13,COBEE,G,Sistema Zongo,01:00,14:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-13,COBEE,G,Sistema Miguillas,01:00,19:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-13,CRE,D,Área Oriental,01:00,24:00,Mayor demanda a la prevista.
+2026-12-13,ENDE DELBENI,D,Área Trinidad,01:00,24:00,Mayor demanda a la prevista.
+2026-12-13,ENDEG,G,Central Eólica San Julián,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-13,ENDEG,G,Central Eólica El Dorado,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
