@@ -221318,3 +221318,56 @@ fecha,de_hrs,a_hrs,descripcion
 2026-12-15,12:57,16:44,"ENDE TRANSMISIÓN realizó trabajos en sistema de comunicaciones de revisión, reparación y tendido de fibra óptica en la línea en 115 kV Potosí - ECEBOL POTOSI."
 2026-12-15,17:36,17:38,"ENDE ANDINA energizó el transformador TRERI23032 de S/E Entre Ríos 2, de acuerdo a Solicitud de Desconexión N° 034-2026."
 2026-12-15,21:55,24:00,"Las Lomas realizó energización de las celdas EAF 24 MVA y LF 5 MVA de S/E Las Lomas, de acuerdo a Solicitud de Desconexión N° 15-12-N168."
+2026-12-16,00:00,16:35,"Las Lomas realizó energización de las celdas EAF 24 MVA y LF 5 MVA de S/E Las Lomas, de acuerdo a Solicitud de Desconexión N° 15-12-N168."
+2026-12-16,00:00,24:00,"DELAPAZ energizó en vacío el transformador TRKEN06905 de S/E Kenko, de acuerdo a Solicitud de Desconexión N° 20-2024."
+2026-12-16,00:00,24:00,"DELAPAZ energizó en vacío la línea en 115 kV Rosassani - Tap Bahai, desde el extremo Tap Bahai."
+2026-12-16,00:00,24:00,"En cumplimento a la resolución AETN 794/2026, permanece desenergizada la línea en 69 kV Karachipampa - Potosí, quedando la misma disponible para cualquier requerimiento del Sistema."
+2026-12-16,00:00,24:00,"ENDE ANDINA desenergizó el transformador TRSUR23040 de S/E Yaguacua para realizar trabajos de inspección tipo I, de acuerdo a Solicitud de Desconexión N° GOM-01-02."
+2026-12-16,00:00,24:00,"GUABIRÁ ENERGÍA S.A. realizó trabajos de desconexión de su sistema del SIN por finalización del periodo de operación anual, de acuerdo a Solicitud de Desconexión N° GBE-2026-12-14."
+2026-12-16,00:00,24:00,"ENDE  GUARACACHI realizó trabajos de mantenimiento anual de bahía de transformador TREWA11501 de S/E Warnes, de acuerdo a Solicitud de Desconexión N° 27-2026."
+2026-12-16,00:00,24:00,"DELAPAZ realizó trabajos de ejecución del proyecto línea 115 kV San Roque - Tap Río Seco (doble terna), de acuerdo a Solicitud de Desconexión N° 115-2026."
+2026-12-16,00:00,24:00,"ENDE GUARACACHI realizó la desconexión del transformador TRUNA11501 en S/E Central Unagro, de acuerdo a Solicitud de Desconexión N° 25-2026."
+2026-12-16,00:00,24:00,"El CNDC registró en el sistema SCADA, señal analógica errónea de la línea en 230 kV Punutuma - Uyuni en S/E Punutuma, debido a falla de comunicación."
+2026-12-16,00:00,24:00,ENDE CORANI informó que la toma Santa Isabel se encuentra fuera de servicio.
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales analógicas de potencia activa y reactiva de la línea en 69 kV Guaracachi-Trompillo 1 en S/E Trompillo, debido a problemas en sistema de telecontrol."
+2026-12-16,00:00,24:00,"DELAPAZ informó indisponibilidad del relé diferencial de barra en 115 kV en S/E Avenida Arce, debido a una falla interna en el relé, de acuerdo a correo electrónico de fecha 02/08/2023."
+2026-12-16,00:00,24:00,"ELFEC realizó maniobras para trabajos de desmontaje de transformador de potencia TRALA11501 en S/E Alalay, de acuerdo a Solicitud de Desconexión N° 98/2026."
+2026-12-16,00:00,24:00,"ELFEC realizó maniobras para trabajos de cambio de transformador de potencia TRSAN11501 en S/E Santivañez, de acuerdo a Solicitud de Desconexión N° 93/2026."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales digitales de S/E Las Lomas, debido a problemas en equipo de comunicación."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales analógicas de S/E Ocurí, debido a problemas de telecontrol."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señal de estado del interruptor de la unidad KAN, debido a problemas de telecontrol."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales analógicas de S/E Caiza, debido a problemas del enlace de comunicación."
+2026-12-16,00:00,24:00,"SEPSA deshabilitó la protección diferencial (87T) del transformador TRPUN069 de S/E Punutuma, debido a inestabilidad en la función 87T, de acuerdo a correo electrónico de fecha 28/09/2022."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales digitales de Planta Solar Yunchará, debido a problemas en equipo de comunicación."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales analógicas y de estado del transformador TRHUN069 de S/E Huanuni, debido a problemas en equipo de comunicaciones."
+2026-12-16,00:00,24:00,"El CNDC registró en el sistema SCADA señales incorrectas en la estampa de tiempo de los interruptores A855, D8510, D8511 y del seccionador 55-2 de S/E Paraíso, debido a problemas en telecontrol."
+2026-12-16,00:00,24:00,"SEPSA informó que se encuentra deshabilitada la protección diferencial de línea PP1 y PP2 de la línea en 115 kV Potosí - Velarde, por trabajos de reubicación del tablero principal de comunicaciones en S/E Potosí."
+2026-12-16,00:00,24:00,"El CNDC registró en el sistema SCADA señales incorrectas en la estampa de tiempo del interruptor IM42 de S/E Trinidad, debido a problemas de sincronización GPS."
+2026-12-16,00:00,24:00,"CRE realizó la desenergización de la línea en 115 kV Bélgica - Valle Sánchez, por estructura afectada por crecida de río, de acuerdo a Solicitud de Desconexión N° GOO/073/2025."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señal de estado de interruptores de S/E Landara, debido a problemas en enlace de comunicación."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales de estado de los interruptores L3B9 en S/E Cuadro Siglo línea Catavi, L1B9 línea a Huanuni y señales analógicas del transformador TRCSG069, debido a daño en la unidad terminal remota (RTU)."
+2026-12-16,00:00,24:00,"ISABOL realizó la deshabilitación de la función de bloqueo por oscilación de potencia en los relés PL1 y PL2 en S/E Santivañez, de acuerdo a correo electrónico de fecha 04/02/2026."
+2026-12-16,00:00,24:00,"El CNDC registró en el sistema SCADA señales incorrectas en la estampa de tiempo del interruptor L2-661 y de los seccionadores L-61b, L-61c y L-10b de S/E Litio, debido a problemas en gateway."
+2026-12-16,00:00,24:00,ENDE TRANSMISIÓN deshabilitó el disparo de sobre temperatura de devanado en 500 kV en el autotransformador ATBRE50002 de S/E Brechas.
+2026-12-16,00:00,24:00,"El CNDC registró en el sistema SCADA señales incorrectas en la estampa de tiempo del interruptor B792 de S/E Villamontes, debido a problemas en equipo de comunicación."
+2026-12-16,00:00,24:00,"ENDE TRANSMISIÓN realizó la habilitación de disparos sin enlace diferencial en los relés A149 y A150 de S/E Valle Hermoso, debido a anomalía detectada en el relé PP1 del interruptor 700 de S/E Rafael Urquidi propiedad de ELFEC, de acuerdo a correo electrónico de fecha 25/05/2026."
+2026-12-16,00:00,24:00,La generación de Refinería Gualberto Villarroel (RYPFB) inyectó excedentes de 0.8 MW.
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales analógicas de las unidades ARJ09, ARJ11, ARJ12, ARJ13 y ARJ14, debido a problemas en RTU."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales analógicas y discretas en S/E Irpa Irpa línea a Coboce, debido a problemas en equipo de comunicaciones."
+2026-12-16,00:00,24:00,"El CNDC no contó en el sistema SCADA con señales analógicas de Central Eólica Qollpana Fase 1, debido a problemas en equipo de comunicación."
+2026-12-16,07:00,13:01,"SEPSA realizó trabajos de mantenimiento de alimentador Agua Dulce de S/E Velarde II, de acuerdo a Solicitud de Desconexión N° SE_VEL 046/2026."
+2026-12-16,07:52,14:16,"ENDE TRANSMISIÓN realizó trabajos de mediciones completas, inspección, verificación y ajuste de interruptor B495 de S/E Telamayu, de acuerdo a Solicitud de Desconexión N° 088/2026-2027."
+2026-12-16,08:04,24:00,"ENDE TRANSMISIÓN realizó trabajos de cambio de estructura vanos 001-002, 172-pórtico y mediciones completas, inspección, ajustes a interruptor Z671 en S/E Bélgica, de acuerdo a Solicitud de Desconexión N° 093/2026-2027."
+2026-12-16,08:08,17:10,ENDE TRANSMISIÓN realizó inspección de equipos de patio y medición de bancos de baterías en S/E Yapacaní.
+2026-12-16,08:30,08:30,SDB informó perfiles bajos de voltaje en la red de M.T (23 kV); ENDE DEORURO informó voltaje nominal en 69 kV y 24.9 kV en S/E Caracollo.
+2026-12-16,08:30,12:52,"ENDE TRANSMISIÓN realizó inspección de equipos de patio, inspección de grupo electrógeno y medición de banco de baterías en S/E Bermejo."
+2026-12-16,08:41,15:21,ENDE TRANSMISIÓN realizó inspección de equipos de patio y medición de bancos de baterías en S/E Punutuma.
+2026-12-16,08:53,17:25,ENDE TRANSMISIÓN realizó inspección de equipos de patio y medición de banco de baterías en S/E Guarayos.
+2026-12-16,09:04,17:24,ENDE TRANSMISIÓN realizó inspección de equipos de patio en S/E San José.
+2026-12-16,09:09,16:47,ENDE TRANSMISIÓN realizó trabajos de mejoras en circuitos AC y construcción de obras civiles en S/E Potosí.
+2026-12-16,09:27,17:40,ENDE TRANSMISIÓN realizó inspección de equipos de patio en S/E Entre Ríos I y II.
+2026-12-16,09:30,13:18,ENDE TRANSMISIÓN realizó instalación de equipos en sistema de comunicaciones en S/E Potosí.
+2026-12-16,09:56,16:04,"ENDE TRANSMISIÓN realizó trabajos de verificación de alineamiento mecánico y contacto de seccionadores 22-a, 22-b, 24-a, 24-b en S/E Palca, de acuerdo a Solicitud de Desconexión N° 086/2026-2027."
+2026-12-16,10:04,12:26,"DELAPAZ realizó trabajos de desconexión de unidad de tratamiento de despolarización de azufre corrosivo de transformador TRPAM115 de S/E Pampahasi, de acuerdo a Solicitud de Desconexión N° 117-2026."
+2026-12-16,11:56,15:20,ENDE TRANSMISIÓN realizó trabajos de inspección mensual a equipos de patio y medición de banco de baterías 125 V dc en S/E Caihuasi.
+2026-12-16,11:59,15:10,ENDE TRANSMISIÓN realizó trabajos en sistema de comunicaciones en S/E Salar.
