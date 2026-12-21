@@ -27403,3 +27403,20 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-12-17,DELAPAZ,D,Área Norte,09:00,18:00,Mayor demanda a la prevista.
 2026-12-17,CRE,D,Área Oriental,10:00,24:00,Mayor demanda a la prevista.
 2026-12-17,ENDE CORANI,G,Central eólica Qollpana I y II,12:00,22:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-18,DELAPAZ,D,Área Norte,01:00,24:00,Mayor demanda a la prevista.
+2026-12-18,CRE,D,Área Oriental,01:00,24:00,Mayor demanda a la prevista.
+2026-12-18,COBEE,G,Sistema Miguilla,01:00,24:00,Mayores aportes laterales de agua a los previstos.
+2026-12-18,COBEE,G,Sistema Zongo,02:00,10:00,Mayores aportes laterales de agua a los previstos.
+2026-12-18,SETAR,D,Área Tarija,09:00,24:00,Mayor demanda a la prevista.
+2026-12-19,COBEE,G,Sistema Zongo,00:00,10:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-19,COBEE,G,Sistema Miguillas,00:00,15:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-19,SETAR,D,Área Tarija,01:00,24:00,Mayor demanda a la prevista.
+2026-12-19,ENDE CORANI,G,Central eólica Qollpana I y II,12:00,24:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-20,COBEE,G,Sistema Miguillas,01:00,06:00,Mayores aportes laterales a lo previsto.
+2026-12-20,COBEE,G,Sistema Zongo,01:00,06:00,Mayores aportes laterales a lo previsto.
+2026-12-20,CESSA,D,Área Sucre,01:00,07:00,Mayor demanda a la prevista.
+2026-12-20,DELAPAZ,D,Área Norte,01:00,07:00,Mayor demanda a la prevista.
+2026-12-20,SEPSA,D,Área Potosí,01:00,16:00,Menor demanda a la prevista.
+2026-12-20,SETAR,D,Área Tarija,01:00,16:00,Mayor demanda a la prevista.
+2026-12-20,ENDE DELBENI,D,Área Trinidad,01:00,24:00,Mayor demanda a la prevista.
+2026-12-20,CRE,D,Área Oriental,03:00,24:00,Mayor demanda a la prevista.
