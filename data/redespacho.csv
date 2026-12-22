@@ -27420,3 +27420,14 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-12-20,SETAR,D,Área Tarija,01:00,16:00,Mayor demanda a la prevista.
 2026-12-20,ENDE DELBENI,D,Área Trinidad,01:00,24:00,Mayor demanda a la prevista.
 2026-12-20,CRE,D,Área Oriental,03:00,24:00,Mayor demanda a la prevista.
+2026-12-21,DELAPAZ,D,Área Norte,01:00,05:00,Mayor demanda a la prevista.
+2026-12-21,CRE,D,Área Oriental,01:00,24:00,Mayor demanda a la prevista.
+2026-12-21,ENDE CORANI,G,Central Eólica Qollpana I y II,06:00,24:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-21,SETAR,D,Área Tarija,08:00,24:00,Mayor demanda a la prevista.
+2026-12-21,ENDEG,G,Central Solar Uyuni I y II,12:00,18:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-21,ENDEG,G,Central Solar Oruro I y II,12:00,19:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-21,ENDEG,G,Central Eólica El Dorado,12:00,21:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-21,ENDE DELBENI,D,Área Trinidad,15:00,18:00,Mayor demanda a la prevista.
+2026-12-21,ENDEG,G,Central Eólica Warnes,15:00,24:00,"Mayor generación, disponibilidad de la central."
+2026-12-21,SEPSA,D,Área Potosí,17:00,24:00,Menor demanda a la prevista.
+2026-12-21,CESSA,D,Área Sucre,20:00,24:00,Mayor demanda a la prevista.
