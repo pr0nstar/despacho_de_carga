@@ -27431,3 +27431,14 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-12-21,ENDEG,G,Central Eólica Warnes,15:00,24:00,"Mayor generación, disponibilidad de la central."
 2026-12-21,SEPSA,D,Área Potosí,17:00,24:00,Menor demanda a la prevista.
 2026-12-21,CESSA,D,Área Sucre,20:00,24:00,Mayor demanda a la prevista.
+2026-12-22,COBEE,G,Sistema Zongo,01:00,06:00,Mayores aportes laterales a lo previsto.
+2026-12-22,COBEE,G,Sistema Miguillas,01:00,06:00,Mayores aportes laterales a lo previsto.
+2026-12-22,CRE,D,Área Oriental,01:00,08:00,Mayor demanda a la prevista.
+2026-12-22,ENDE DELBENI,D,Área Trinidad,01:00,23:00,Menor demanda a la prevista.
+2026-12-22,SETAR,D,Área Tarija,01:00,24:00,Mayor demanda a la prevista.
+2026-12-22,ENDEG,G,Central Eólica Warnes,01:00,24:00,"Mayor generación, disponibilidad de la central."
+2026-12-22,ENDEG,G,Central Eólica El Dorado,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-22,ENDE CORANI,G,Central Eólica Qollpana I y II,01:00,24:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-22,HB,G,Sistema Taquesi,02:30,12:00,Mayores aportes a lo previsto.
+2026-12-22,ENDEG,G,Central Solar Uyuni I y II,11:00,18:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-22,CESSA,D,Área Sucre,14:00,24:00,Mayor demanda a la prevista.
