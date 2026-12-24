@@ -330210,3 +330210,81 @@ fecha,agente,cat,componente,de_hrs,a_hrs,tipo,trabajo
 2026-12-22,ENDEG,G,TRI-MOS02401,09:29,12:02,Forzado,Poda de vegetación cercana a la línea.
 2026-12-22,ENDEG,G,TRI-MOS02401,17:29,24:00,Programado,Inspección y revisión del sistema de barras del bloque de celdas 2.
 2026-12-22,ENDE,T,TRTRI11501,18:36,24:00,Programado,Inspección y revisión del sistema de barras del bloque de celdas 2.
+2026-12-23,ENDEG,G,EDO05,00:00,08:28,Forzado,Falla de aerogenerador.
+2026-12-23,ENDEG,G,EDO11,00:00,08:32,Forzado,Falla de aerogenerador.
+2026-12-23,ENDE CORANI,G,QOL01,00:00,09:53,Forzado,Falla sistema de pitch.
+2026-12-23,ENDE ANDINA,G,TRSUR23040,00:00,10:53,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-23,ENDE ANDINA,G,TRSUR23041,00:00,10:54,Programado,Inspección tipo I. Mantenimiento auxiliares ciclo combinado.
+2026-12-23,ENDE,T,TRTRI11501,00:00,17:00,Programado,Inspección y revisión del sistema de barras del bloque de celdas 2.
+2026-12-23,AGUAÍ ENERGÍA,G,TRAGU11502,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,AGUAÍ ENERGÍA,G,AGU03,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,AGUAÍ ENERGÍA,G,TRAGU11505,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,AGUAÍ ENERGÍA,G,AGU02,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,CE,G,BUL03,00:00,24:00,Forzado,Restricción de gas a la central.
+2026-12-23,COBEE,G,COS-RSE115,00:00,24:00,Programado,Ejecución de proyecto línea aérea 115 kV San Roque – Tap Río Seco.
+2026-12-23,CRE,D,BEL-VSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-23,CRE,D,TRVSA11501,00:00,24:00,Forzado,Trabajos en estructura de AT de la línea Bélgica - Valle Sánchez en riesgo por la crecida del río.
+2026-12-23,CRE,D,ALI_03_11,00:00,24:00,Forzado,Pérdida de gas SF6 en la celda número 10 en media tensión.
+2026-12-23,DELAPAZ,D,TRKEN06905,00:00,24:00,Forzado,Energizado en vacío.
+2026-12-23,DELAPAZ,D,ROS-TBA115,00:00,24:00,Programado,Requerimiento operativo.
+2026-12-23,DELAPAZ,D,TRCRN11502,00:00,24:00,Programado,Energizado en vacío.
+2026-12-23,ELFEC,D,TRALA11501,00:00,24:00,Programado,Desmontaje de transformador T-290.
+2026-12-23,ELFEC,D,TRSAN11501,00:00,24:00,Programado,Cambio de transformador.
+2026-12-23,EMVINTO,CNR,TRCMV06902,00:00,24:00,Forzado,"Mantenimiento, cambio de aceite dieléctrico."
+2026-12-23,ENDE,T,MOX-TRI115,00:00,24:00,Programado,Requerimiento operativo.
+2026-12-23,ENDE ANDINA,G,SUR41,00:00,24:00,Programado,"Extensión de mantenimiento, inspección tipo I y mantenimiento auxiliares ciclo combinado."
+2026-12-23,ENDE ANDINA,G,SUR42,00:00,24:00,Programado,"Extensión de mantenimiento, inspección tipo I y mantenimiento auxiliares ciclo combinado."
+2026-12-23,ENDE ANDINA,G,SUR40,00:00,24:00,Programado,"Extensión de mantenimiento, inspección tipo I y mantenimiento auxiliares ciclo combinado."
+2026-12-23,ENDE ANDINA,G,ERI02,00:00,24:00,Programado,Mantenimiento.
+2026-12-23,ENDE ANDINA,G,ERI01,00:00,24:00,Programado,Mantenimiento.
+2026-12-23,ENDE ANDINA,G,ERI04,00:00,24:00,Programado,Mantenimiento.
+2026-12-23,ENDE GUARACACHI,G,ARJ01,00:00,24:00,Forzado,Mantenimiento en sistema de lubricación.
+2026-12-23,ENDE GUARACACHI,G,UNA01,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,ENDE GUARACACHI,G,SBU01,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,ENDE GUARACACHI,G,TRUNA11501,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,ENDE GUARACACHI,G,ARJ15,00:00,24:00,Programado,Mantenimiento general del motor.
+2026-12-23,ENDE GUARACACHI,G,ARJ03,00:00,24:00,Forzado,Mantenimiento en sistema de refrigeración.
+2026-12-23,ENDE GUARACACHI,G,ARJ02,00:00,24:00,Forzado,Mantenimiento en sistema de arranque.
+2026-12-23,ENDE ORURO,D,TRINT11501,00:00,24:00,Forzado,Causas internas de la planta.
+2026-12-23,ENDE TRANSMISION,T,REBRE50001,00:00,24:00,Forzado,Energización de los autotransformadores ATBRE50001 y ATBRE50001.
+2026-12-23,ENDE TRANSMISION,T,YAP-BEL23001,00:00,24:00,Programado,"Cambio de estructura vanos 001-002, 172-pórtico, mediciones completas, inspección y ajustes a interruptor Z671."
+2026-12-23,ENDE VALLE HERMOSO,G,VHE06,00:00,24:00,Programado,Mantenimiento overhaul.
+2026-12-23,ENDE VALLE HERMOSO,G,VHE02,00:00,24:00,Programado,"Extensión de mantenimiento, inspección en sección caliente de turbina."
+2026-12-23,ENDEG,G,EDO08,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-23,ENDEG,G,EDO06,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-23,ENDEG,G,EDO13,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-23,ENDEG,G,SJU06,00:00,24:00,Programado,Mejora de puesta a tierra en palas.
+2026-12-23,ENDEG,G,TRI-MOS02401,00:00,24:00,Programado,Inspección y revisión del sistema de barras del bloque de celdas 2.
+2026-12-23,ENDEG,G,EDO04,00:00,24:00,Forzado,Falla de aerogenerador.
+2026-12-23,ENDEG,G,EDO01,00:00,24:00,Programado,Cambio de dampers.
+2026-12-23,ENDEG,G,SJU10,00:00,24:00,Forzado,Falla por alarma de vibración.
+2026-12-23,ENDEG,G,EDO09,00:00,24:00,Forzado,Alta vibración en gearbox.
+2026-12-23,ENDEG,G,EWA01,00:00,24:00,Forzado,Daño en gearbox.
+2026-12-23,ENDEG,G,SJU11,00:00,24:00,Forzado,Bajo nivel de aceite en gearbox.
+2026-12-23,GBE,G,MON-GBE115,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,GBE,G,IAG01,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,GBE,G,TRGBE11501,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,GBE,G,GBE01,00:00,24:00,Programado,Periodo interzafra.
+2026-12-23,SEPSA,D,TRVEL06904,00:00,24:00,Programado,Energizado en vacío.
+2026-12-23,SETAR,D,TRTAJ11502,00:00,24:00,Programado,Trabajos de adecuación de salida de línea subterránea TAJ-VAV02401 y 02; y alimentadores de S/E Tarija en 24.9 kV.
+2026-12-23,SETAR,D,TRCRI06901,00:00,24:00,Programado,Intercambio de transformador 1 por transformador 2 de subestación Caraparí.
+2026-12-23,SETAR,D,TRVAB11503,00:00,24:00,Programado,Intercambio de transformadores de potencia de 115/6.6 kV.
+2026-12-23,ENDE DELBENI,D,ALI_110,04:54,07:43,Programado,"Instalación de pararrayos y soportes seccionador de barra interruptor D851, ajuste general por termografía reconectador REC-36."
+2026-12-23,ENDEG,G,TRI-MOS02402,04:55,07:42,Programado,"Instalación de pararrayos y soportes seccionador de barra interruptor D851, ajuste general por termografía reconectador REC-36."
+2026-12-23,ENDEG,G,MOA05,04:55,07:42,Programado,"Instalación de pararrayos y soportes seccionador de barra interruptor D851, ajuste general por termografía reconectador REC-36."
+2026-12-23,ENDEG,G,MOA02,04:55,07:42,Programado,"Instalación de pararrayos y soportes seccionador de barra interruptor D851, ajuste general por termografía reconectador REC-36."
+2026-12-23,ENDEG,G,MOA07,04:55,07:42,Programado,"Instalación de pararrayos y soportes seccionador de barra interruptor D851, ajuste general por termografía reconectador REC-36."
+2026-12-23,ENDEG,G,MOA06,04:55,07:42,Programado,"Instalación de pararrayos y soportes seccionador de barra interruptor D851, ajuste general por termografía reconectador REC-36."
+2026-12-23,ENDEG,G,MOA08,04:55,07:42,Programado,"Instalación de pararrayos y soportes seccionador de barra interruptor D851, ajuste general por termografía reconectador REC-36."
+2026-12-23,SDB,G,QUE02,07:04,07:14,Programado,Trabajos de mantenimiento preventivo en los equipos de patio de la S/E Caracollo.
+2026-12-23,SDB,G,TKA-CHT024,07:04,12:00,Programado,Trabajos de mantenimiento preventivo en los equipos de patio de la S/E Caracollo.
+2026-12-23,SDB,G,QUE01,07:04,12:00,Programado,Trabajos de mantenimiento preventivo en los equipos de patio de la S/E Caracollo.
+2026-12-23,ENDE ORURO,D,TRCRC069,10:08,12:00,Programado,Trabajos de mantenimiento preventivo en los equipos de patio de la S/E Caracollo.
+2026-12-23,ENDE ORURO,D,CRC-SOC069,10:08,12:00,Programado,Trabajos de mantenimiento preventivo en los equipos de patio de la S/E Caracollo.
+2026-12-23,ENDE ORURO,D,CRC-TCO069,10:11,11:56,Programado,Trabajos de mantenimiento preventivo en los equipos de patio de la S/E Caracollo.
+2026-12-23,ENDE ORURO,D,CRC-SOC069,12:00,12:08,Forzado,Extensión de mantenimiento.
+2026-12-23,ENDE ORURO,D,TRCRC069,12:00,12:10,Forzado,Extensión de mantenimiento.
+2026-12-23,SDB,G,QUE01,12:00,13:59,Programado,Extensión de mantenimiento.
+2026-12-23,SDB,G,TKA-CHT024,12:00,13:59,Forzado,Extensión de mantenimiento.
+2026-12-23,SDB,G,QUE02,13:55,13:59,Programado,Extensión de mantenimiento.
+2026-12-23,ENDE,T,TRTRI11501,17:00,20:55,Forzado,Extensión de mantenimiento.

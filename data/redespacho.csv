@@ -27442,3 +27442,10 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-12-22,HB,G,Sistema Taquesi,02:30,12:00,Mayores aportes a lo previsto.
 2026-12-22,ENDEG,G,Central Solar Uyuni I y II,11:00,18:00,"Menor generación, condiciones climáticas desfavorables."
 2026-12-22,CESSA,D,Área Sucre,14:00,24:00,Mayor demanda a la prevista.
+2026-12-23,COBEE,G,Sistema Zongo,01:00,14:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-23,SETAR,D,Área Tarija,01:00,24:00,Mayor demanda a la prevista.
+2026-12-23,ENDEG,G,Central eólica El Dorado,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-23,COBEE,G,Sistema Miguillas,02:00,24:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-23,ENDE CORANI,G,Central eólica Qollpana,07:00,22:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-23,ENDE DELBENI,D,Área Trinidad,13:00,24:00,Menor demanda a la prevista.
+2026-12-23,ENDEG,G,Central solar Oruro I y II,14:00,18:00,"Menor generación, condiciones climáticas desfavorables."
