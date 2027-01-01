@@ -27516,3 +27516,8 @@ fecha,agente,cat,componente,de_hrs,a_hrs,descripcion
 2026-12-29,COBEE,G,Sistema Zongo,14:00,20:00,Mayores aportes laterales de agua a lo previsto.
 2026-12-29,COBEE,G,Sistema Miguillas,14:00,24:00,Mayores aportes laterales de agua a lo previsto.
 2026-12-29,ENDEG,G,Central Solar Oruro I y II,15:00,18:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-30,COBEE,G,Sistema Zongo,01:00,20:00,Mayores aportes laterales de agua a lo previsto.
+2026-12-30,ENDE CORANI,G,Central eólica Qollpana I y II,01:00,20:00,"Mayor generación, condiciones climáticas favorables."
+2026-12-30,ENDEG,G,Central eólica El Dorado,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-30,ENDEG,G,Central eólica San Julián,01:00,24:00,"Menor generación, condiciones climáticas desfavorables."
+2026-12-30,COBEE,G,Sistema Miguillas,01:00,24:00,Mayores aportes laterales de agua a lo previsto.

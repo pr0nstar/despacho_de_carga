@@ -91384,3 +91384,7 @@ fecha,agente,cat,componente,de_hrs,a_hrs,potencia,causa
 2026-12-29,ENDE GUARACACHI,G,GCH10,00:00,24:00,55.70 MW,Calentamiento de carcaza de turbina.
 2026-12-29,ENDE GUARACACHI,G,GCH12,00:00,24:00,74.90 MW,Calentamiento de carcaza de turbina.
 2026-12-29,ENDE GUARACACHI,G,GCH09,00:00,24:00,56.10 MW,Calentamiento de carcaza de turbina.
+2026-12-30,ENDE GUARACACHI,G,GCH10,00:00,24:00,55.70 MW,Calentamiento de carcaza de turbina.
+2026-12-30,ENDE GUARACACHI,G,GCH12,00:00,24:00,74.90 MW,Calentamiento de carcaza de turbina.
+2026-12-30,ENDE GUARACACHI,G,GCH09,00:00,24:00,56.10 MW,Calentamiento de carcaza de turbina.
+2026-12-30,CE,G,BUL01,14:00,15:52,29.20 MW,Restricción de gas a la central.
